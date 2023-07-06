@@ -8,7 +8,7 @@
 ### Under the Hood
   - Project Structure
   - Tech Stack & Dependencies
-  - Data Preparation
+  - [Data Preparation](https://github.com/bioinfodlsu/rice-pilaf/wiki/Data-Preparation)
   - Data Passing & Persistence
   - Containerization
   - CI/CD Pipeline
