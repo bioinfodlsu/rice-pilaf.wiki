@@ -1,5 +1,3 @@
-# Datasets Used
-
 ## Genome and annotations
 Reference genome assembly and genome annotations of the Nipponbare and other populations were obtained
 from [Rice Gene Index](https://riceome.hzau.edu.cn/download.html)
