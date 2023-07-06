@@ -1,4 +1,4 @@
-### About RicePilaf
+### [About RicePilaf](https://github.com/bioinfodlsu/rice-pilaf/wiki)
 ### Features
   - Lift-Over
   - Co-Expression Network Analysis
