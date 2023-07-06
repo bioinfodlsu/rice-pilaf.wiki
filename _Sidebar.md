@@ -1,0 +1,17 @@
+- About RicePilaf
+- Features
+  - Lift-Over
+  - Co-Expression Network Analysis
+  - Enrichment of Regulatory Features
+  - Open Chromatin
+- Datasets Used
+- Under the Hood
+  - Project Structure
+  - Tech Stack & Dependencies
+  - Data Preparation
+  - Data Passing & Persistence
+  - Containerization
+  - CI/CD Pipeline
+  - Anatomy of a Feature
+  - Adding New Features
+- Development Team
