@@ -4,7 +4,7 @@
   - Co-Expression Network Analysis
   - Enrichment of Regulatory Features
   - Open Chromatin
-### [Datasets Used[(https://github.com/bioinfodlsu/rice-pilaf/wiki/Datasets-Used)
+### [Datasets Used](https://github.com/bioinfodlsu/rice-pilaf/wiki/Datasets-Used)
 ### Under the Hood
   - Project Structure
   - Tech Stack & Dependencies
