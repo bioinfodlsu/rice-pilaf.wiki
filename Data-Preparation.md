@@ -121,7 +121,7 @@ Prerequisites:
 -   The source code of ClusterONE is also hosted on [GitHub](https://github.com/ntamas/cl1).
 
 ```
-java -jar cluster_one-1.0.jar --output-format csv --min-density {MIN_DENSITY} ../../../static/raw_data/networks/OS-CX.txt > ../../../static/raw_data/networks_modules/OS-CX/temp/clusterone/clusterone-results-{MIN_DENSITY * 100}.csv
+java -jar module_detection/cluster_one-1.0.jar --output-format csv --min-density {MIN_DENSITY} ../../../static/raw_data/networks/OS-CX.txt > ../../../static/raw_data/networks_modules/OS-CX/temp/clusterone/clusterone-results-{MIN_DENSITY * 100}.csv
 python module_util/get-modules-from-clusterone-results.py ../../../static/raw_data/networks_modules/OS-CX/temp/clusterone/clusterone-results-{MIN_DENSITY * 100}.csv ../../../static/raw_data/networks_modules/OS-CX/module_list/clusterone/{MIN_DENSITY * 100}
 ```
 
