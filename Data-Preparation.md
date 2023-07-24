@@ -191,7 +191,7 @@ Prerequisites:
 Rscript --vanilla enrichment_analysis/ontology_enrichment/go-enrichment.r -g ../../../static/raw_data/networks_modules/{NETWORK}/module_list/{ALGO}/{PARAM}/{ALGO}-module-list.tsv -i {MODULE_NUM} -b ../../../static/app_data/networks_display/{NETWORK}/all-genes.txt -m ../../../static/raw_data/enrichment_analysis/go/{NETWORK}/go-annotations.tsv -o ../../../static/app_data/enrichment_analysis/{NETWORK}/output/{ALGO}/{PARAM}/ontology_enrichment/go
 ```
 
-Output: Results table in `../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/ontology_enrichment/go`
+Output: Results table in `../../../static/app_data/enrichment_analysis/{NETWORK}/output/{ALGO}/{PARAM}/ontology_enrichment/go`
 
 #### b. Trait Ontology Enrichment Analysis
 
@@ -201,10 +201,10 @@ Prerequisites:
     -   [`clusterProfiler`](https://bioconductor.org/packages/release/bioc/html/clusterProfiler.html)
 
 ```
-Rscript --vanilla enrichment_analysis/ontology_enrichment/to-enrichment.r -g ../../../static/raw_data/networks_modules/{NETWORK}/module_list/{ALGO}/{PARAM}/{ALGO}-module-list.tsv -i {MODULE_NUM} -b ../../../static/app_data/networks_display/{NETWORK}/all-genes.txt -m ../../../static/raw_data/enrichment_analysis/to/to-annotations.tsv -t ../../../static/raw_data/enrichment_analysis/to/to-id-to-name.tsv -o ../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/ontology_enrichment/to
+Rscript --vanilla enrichment_analysis/ontology_enrichment/to-enrichment.r -g ../../../static/raw_data/networks_modules/{NETWORK}/module_list/{ALGO}/{PARAM}/{ALGO}-module-list.tsv -i {MODULE_NUM} -b ../../../static/app_data/networks_display/{NETWORK}/all-genes.txt -m ../../../static/raw_data/enrichment_analysis/to/{NETWORK}/to-annotations.tsv -t ../../../static/raw_data/enrichment_analysis/to/{NETWORK}/to-id-to-name.tsv -o ../../../static/app_data/enrichment_analysis/{NETWORK}/output/{ALGO}/{PARAM}/ontology_enrichment/to
 ```
 
-Output: Results table in `../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/ontology_enrichment/to`
+Output: Results table in `../../../static/app_data/enrichment_analysis/{NETWORK}/output/{ALGO}/{PARAM}/ontology_enrichment/to`
 
 #### c. Plant Ontology Enrichment Analysis
 
@@ -214,10 +214,10 @@ Prerequisites:
     -   [`clusterProfiler`](https://bioconductor.org/packages/release/bioc/html/clusterProfiler.html)
 
 ```
-Rscript --vanilla enrichment_analysis/ontology_enrichment/po-enrichment.r -g ../../../static/raw_data/networks_modules/{NETWORK}/module_list/{ALGO}/{PARAM}/{ALGO}-module-list.tsv -i {MODULE_NUM} -b ../../../static/app_data/networks_display/{NETWORK}/all-genes.txt -m ../../../static/raw_data/enrichment_analysis/po/po-annotations.tsv -t ../../../static/raw_data/enrichment_analysis/po/po-id-to-name.tsv -o ../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/ontology_enrichment/po
+Rscript --vanilla enrichment_analysis/ontology_enrichment/po-enrichment.r -g ../../../static/raw_data/networks_modules/{NETWORK}/module_list/{ALGO}/{PARAM}/{ALGO}-module-list.tsv -i {MODULE_NUM} -b ../../../static/app_data/networks_display/{NETWORK}/all-genes.txt -m ../../../static/raw_data/enrichment_analysis/po/{NETWORK}/po-annotations.tsv -t ../../../static/raw_data/enrichment_analysis/po/{NETWORK}/po-id-to-name.tsv -o ../../../static/app_data/enrichment_analysis/{NETWORK}/output/{ALGO}/{PARAM}/ontology_enrichment/po
 ```
 
-Output: Results table in `../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/ontology_enrichment/po`
+Output: Results table in `../../../static/app_data/enrichment_analysis/{NETWORK}/output/{ALGO}/{PARAM}/ontology_enrichment/po`
 
 ### 2. Pathway Enrichment Analysis
 
@@ -229,10 +229,10 @@ Prerequisites:
     -   [`clusterProfiler`](https://bioconductor.org/packages/release/bioc/html/clusterProfiler.html)
 
 ```
-Rscript --vanilla enrichment_analysis/pathway_enrichment/ora-enrichment.r -g ../../../static/app_data/enrichment_analysis/modules/{ALGO}/{PARAM}/transcript/{ALGO}-module-list.tsv -i {MODULE_NUM} -b ../../../static/raw_data/enrichment_analysis/all_genes/transcript/all-genes.tsv -o ../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/pathway_enrichment/ora
+Rscript --vanilla enrichment_analysis/pathway_enrichment/ora-enrichment.r -g ../../../static/app_data/enrichment_analysis/{NETWORK}/modules/{ALGO}/{PARAM}/transcript/{ALGO}-module-list.tsv -i {MODULE_NUM} -b ../../../static/raw_data/enrichment_analysis/all_genes/{NETWORK}/transcript/all-genes.tsv -o ../../../static/app_data/enrichment_analysis/{NETWORK}/output/{ALGO}/{PARAM}/pathway_enrichment/ora
 ```
 
-Output: Results table in `../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/pathway_enrichment/ora`
+Output: Results table in `../../../static/app_data/enrichment_analysis/{NETWORK}/output/{ALGO}/{PARAM}/pathway_enrichment/ora`
 
 #### b. Topology-Based Analysis via Pathway-Express
 
@@ -249,7 +249,7 @@ This recipe assumes that the module of interest is the 100<sup>th</sup> module (
 Rscript --vanilla enrichment_analysis/pathway_enrichment/pe-enrichment.r -g ../../../static/app_data/enrichment_analysis/modules/{ALGO}/{PARAM}/transcript/{ALGO}-module-list.tsv -i {MODULE_NUM} -b ../../../static/raw_data/enrichment_analysis/all_genes/transcript/all-genes.tsv -o ../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/pathway_enrichment/pe
 ```
 
-Output: Results table in `../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/pathway_enrichment/pe`
+Output: Results table in `../../../static/app_data/enrichment_analysis/{NETWORK}/output/{ALGO}/{PARAM}/pathway_enrichment/pe`
 
 This recipe generates additional files needed for the user-facing display of the results on the app:
 
@@ -259,7 +259,7 @@ python enrichment_analysis/util/get-genes-in-pathway-dict.py ../../../static/raw
 wget -O ../../../static/app_data/enrichment_analysis/mapping/kegg-dosa-pathway-names.tsv https://rest.kegg.jp/list/pathway/dosa
 ```
 
-Output: `kegg-dosa-geneset.pickle` and `kega-dosa-pathway-names.tsv` in `../../../static/app_data/enrichment_analysis/mapping`
+Output: `kegg-dosa-geneset.pickle` and `kega-dosa-pathway-names.tsv` in `../../../static/app_data/enrichment_analysis/{NETWORK}/mapping`
 
 
 #### c. Topology-Based Analysis via SPIA
@@ -274,16 +274,16 @@ Prerequisites:
 This recipe assumes that the module of interest is the 100<sup>th</sup> module (as specified using the `-i` parameter) and uses the `dosaSPIA.RData` file generated by SPIA from the KEGG pathway data files for the organism `dosa` (downloaded on May 11, 2023):
 
 ```
-Rscript --vanilla enrichment_analysis/pathway_enrichment/spia-enrichment.r -g ../../../static/app_data/enrichment_analysis/modules/{ALGO}/{PARAM}/transcript/clusterone-module-list.tsv -i {MODULE_NUM} -b ../../../static/raw_data/enrichment_analysis/all_genes/transcript/all-genes.tsv -s ../../../static/raw_data/enrichment_analysis/kegg_dosa/SPIA -o ../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/pathway_enrichment/spia
+Rscript --vanilla enrichment_analysis/pathway_enrichment/spia-enrichment.r -g ../../../static/app_data/enrichment_analysis/{NETWORK}/modules/{ALGO}/{PARAM}/transcript/clusterone-module-list.tsv -i {MODULE_NUM} -b ../../../static/raw_data/enrichment_analysis/all_genes/{NETWORK}/transcript/all-genes.tsv -s ../../../static/raw_data/enrichment_analysis/kegg_dosa/SPIA -o ../../../static/app_data/enrichment_analysis/{NETWORK}/output/{ALGO}/{PARAM}/pathway_enrichment/spia
 ```
 
 If you would like to generate `dosaSPIA.RData` yourself, the recipe is given below. Note, however, that you have to supply the KEGG pathway data files for the organism `dosa` (saved in `../../../static/raw_data/enrichment_analysis/kegg_dosa/XML`). We do not distribute them in compliance with KEGG's licensing restrictions.
 
 ```
-Rscript --vanilla enrichment_analysis/pathway_enrichment/spia-enrichment.r -g ../../../static/app_data/enrichment_analysis/modules/{ALGO}/{PARAM}/transcript/clusterone-module-list.tsv -i {MODULE_NUM} -b ../../../static/raw_data/enrichment_analysis/all_genes/transcript/all-genes.tsv -p ../../../static/raw_data/enrichment_analysis/kegg_dosa/XML -s ../../../static/raw_data/enrichment_analysis/kegg_dosa/SPIA -o ../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/pathway_enrichment/spia
+Rscript --vanilla enrichment_analysis/pathway_enrichment/spia-enrichment.r -g ../../../static/app_data/enrichment_analysis/{NETWORK}/modules/{ALGO}/{PARAM}/transcript/clusterone-module-list.tsv -i {MODULE_NUM} -b ../../../static/raw_data/enrichment_analysis/all_genes/{NETWORK}/transcript/all-genes.tsv -p ../../../static/raw_data/enrichment_analysis/kegg_dosa/XML -s ../../../static/raw_data/enrichment_analysis/kegg_dosa/SPIA -o ../../../static/app_data/enrichment_analysis/{NETWORK}/output/{ALGO}/{PARAM}/pathway_enrichment/spia
 ```
 
-Output: Results table in `../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/pathway_enrichment/spia`
+Output: Results table in `../../../static/app_data/enrichment_analysis/{NETWORK}/output/{ALGO}/{PARAM}/pathway_enrichment/spia`
 
 ## Module Display
 
