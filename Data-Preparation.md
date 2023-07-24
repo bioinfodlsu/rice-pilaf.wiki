@@ -188,10 +188,10 @@ Prerequisites:
     -   [`clusterProfiler`](https://bioconductor.org/packages/release/bioc/html/clusterProfiler.html)
 
 ```
-Rscript --vanilla enrichment_analysis/ontology_enrichment/go-enrichment.r -g ../../../static/raw_data/networks_modules/{NETWORK}/module_list/{ALGO}/{PARAM}/{ALGO}-module-list.tsv -i {MODULE_NUM} -b ../../../static/app_data/networks_display/{NETWORK}/all-genes.txt -m ../../../static/raw_data/enrichment_analysis/go/go-annotations.tsv -o ../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/ontology_enrichment/go
+Rscript --vanilla enrichment_analysis/ontology_enrichment/go-enrichment.r -g ../../../static/raw_data/networks_modules/{NETWORK}/module_list/{ALGO}/{PARAM}/{ALGO}-module-list.tsv -i {MODULE_NUM} -b ../../../static/app_data/networks_display/{NETWORK}/all-genes.txt -m ../../../static/raw_data/enrichment_analysis/go/{NETWORK}/go-annotations.tsv -o ../../../static/app_data/enrichment_analysis/{NETWORK}/output/{ALGO}/{PARAM}/ontology_enrichment/go
 ```
 
-Output: Results table and dot plot in `../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/ontology_enrichment/go`
+Output: Results table in `../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/ontology_enrichment/go`
 
 #### b. Trait Ontology Enrichment Analysis
 
@@ -204,7 +204,7 @@ Prerequisites:
 Rscript --vanilla enrichment_analysis/ontology_enrichment/to-enrichment.r -g ../../../static/raw_data/networks_modules/{NETWORK}/module_list/{ALGO}/{PARAM}/{ALGO}-module-list.tsv -i {MODULE_NUM} -b ../../../static/app_data/networks_display/{NETWORK}/all-genes.txt -m ../../../static/raw_data/enrichment_analysis/to/to-annotations.tsv -t ../../../static/raw_data/enrichment_analysis/to/to-id-to-name.tsv -o ../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/ontology_enrichment/to
 ```
 
-Output: Results table and dot plot in `../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/ontology_enrichment/to`
+Output: Results table in `../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/ontology_enrichment/to`
 
 #### c. Plant Ontology Enrichment Analysis
 
@@ -217,7 +217,7 @@ Prerequisites:
 Rscript --vanilla enrichment_analysis/ontology_enrichment/po-enrichment.r -g ../../../static/raw_data/networks_modules/{NETWORK}/module_list/{ALGO}/{PARAM}/{ALGO}-module-list.tsv -i {MODULE_NUM} -b ../../../static/app_data/networks_display/{NETWORK}/all-genes.txt -m ../../../static/raw_data/enrichment_analysis/po/po-annotations.tsv -t ../../../static/raw_data/enrichment_analysis/po/po-id-to-name.tsv -o ../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/ontology_enrichment/po
 ```
 
-Output: Results table and dot plot in `../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/ontology_enrichment/po`
+Output: Results table in `../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/ontology_enrichment/po`
 
 ### 2. Pathway Enrichment Analysis
 
@@ -232,7 +232,7 @@ Prerequisites:
 Rscript --vanilla enrichment_analysis/pathway_enrichment/ora-enrichment.r -g ../../../static/app_data/enrichment_analysis/modules/{ALGO}/{PARAM}/transcript/{ALGO}-module-list.tsv -i {MODULE_NUM} -b ../../../static/raw_data/enrichment_analysis/all_genes/transcript/all-genes.tsv -o ../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/pathway_enrichment/ora
 ```
 
-Output: Results table and dot plot in `../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/pathway_enrichment/ora`
+Output: Results table in `../../../static/app_data/enrichment_analysis/output/{ALGO}/{PARAM}/pathway_enrichment/ora`
 
 #### b. Topology-Based Analysis via Pathway-Express
 
