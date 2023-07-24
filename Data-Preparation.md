@@ -154,7 +154,7 @@ Rscript --vanilla enrichment_analysis/util/ricegeneid-msu-to-transcript-id.r -g 
 python enrichment_analysis/util/msu-to-transcript-id.py ../../../static/raw_data/enrichment_analysis/temp/{NETWORK}/all-transcript-id.txt ../../../static/raw_data/enrichment_analysis/temp/{NETWORK}/all-na-transcript-id.txt ../../../static/raw_data/enrichment_analysis/rap_db/RAP-MSU_2023-03-15.txt ../../../static/raw_data/enrichment_analysis/rap_db/IRGSP-1.0_representative_annotation_2023-03-15.tsv ../../../static/raw_data/enrichment_analysis/mapping/{NETWORK}
 python enrichment_analysis/util/transcript-to-msu-id.py ../../../static/raw_data/enrichment_analysis/mapping/{NETWORK}/msu-to-transcript-id.pickle ../../../static/app_data/enrichment_analysis/{NETWORK}/mapping
 python enrichment_analysis/util/file-convert-msu.py ../../../static/app_data/networks_display/{NETWORK}/all-genes.txt ../../../static/raw_data/enrichment_analysis/mapping/{NETWORK}/msu-to-transcript-id.pickle ../../../static/raw_data/enrichment_analysis/all_genes/{NETWORK} transcript --skip_no_matches
-python enrichment_analysis/util/file-convert-msu.py ../../../static/raw_data/networks_modules/{NETWORK}/module_list/{ALGO}/{PARAM}/{ALGO}-module-list.tsv ../../../static/raw_data/enrichment_analysis/mapping/msu-to-transcript-id.pickle ../../../static/app_data/enrichment_analysis/modules/{ALGO}/{PARAM} transcript
+python enrichment_analysis/util/file-convert-msu.py ../../../static/raw_data/networks_modules/{NETWORK}/module_list/{ALGO}/{PARAM}/{ALGO}-module-list.tsv ../../../static/raw_data/enrichment_analysis/mapping/{NETWORK}/msu-to-transcript-id.pickle ../../../static/app_data/enrichment_analysis/{NETWORK}/modules/{ALGO}/{PARAM} transcript
 ```
 
 Replace `ALGO` with the algorithm (`fox`, `demon`, `coach`, or `clusterone`) and `PARAM` with the name of the directory containing the module list after running the algorithm with the specified parameter:
@@ -167,9 +167,9 @@ Output:
 This recipe prepares the data needed for ontology enrichment analysis:
 
 ```
-python enrichment_analysis/util/aggregate-go-annotations.py ../../../static/raw_data/enrichment_analysis/go/agrigo.tsv ../../../static/raw_data/enrichment_analysis/go/OryzabaseGeneListAll_20230322010000.txt ../../../static/raw_data/enrichment_analysis/rap_db/IRGSP-1.0_representative_annotation_2023-03-15.tsv ../../../static/raw_data/enrichment_analysis/all_genes/transcript/all-genes.tsv ../../../static/raw_data/mapping/msu-to-transcript-id.pickle ../../../static/raw_data/enrichment_analysis/go
-python enrichment_analysis/util/aggregate-to-annotations.py ../../../static/raw_data/enrichment_analysis/go/OryzabaseGeneListAll_20230322010000.txt ../../../static/raw_data/enrichment_analysis/to
-python enrichment_analysis/util/aggregate-po-annotations.py ../../../static/raw_data/enrichment_analysis/go/OryzabaseGeneListAll_20230322010000.txt ../../../static/raw_data/enrichment_analysis/po
+python enrichment_analysis/util/aggregate-go-annotations.py ../../../static/raw_data/enrichment_analysis/go/agrigo.tsv ../../../static/raw_data/enrichment_analysis/go/OryzabaseGeneListAll_20230322010000.txt ../../../static/raw_data/enrichment_analysis/rap_db/IRGSP-1.0_representative_annotation_2023-03-15.tsv ../../../static/raw_data/enrichment_analysis/all_genes/{NETWORK}/transcript/all-genes.tsv ../../../static/raw_data/mapping/{NETWORK}/msu-to-transcript-id.pickle ../../../static/raw_data/enrichment_analysis/go/{NETWORK}
+python enrichment_analysis/util/aggregate-to-annotations.py ../../../static/raw_data/enrichment_analysis/go/OryzabaseGeneListAll_20230322010000.txt ../../../static/raw_data/enrichment_analysis/to/{NETWORK}
+python enrichment_analysis/util/aggregate-po-annotations.py ../../../static/raw_data/enrichment_analysis/go/OryzabaseGeneListAll_20230322010000.txt ../../../static/raw_data/enrichment_analysis/po/{NETWORK}
 ```
 
 Output: 
