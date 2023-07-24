@@ -259,7 +259,9 @@ python enrichment_analysis/util/get-genes-in-pathway-dict.py ../../../static/raw
 wget -O ../../../static/app_data/enrichment_analysis/{NETWORK}/mapping/kegg-dosa-pathway-names.tsv https://rest.kegg.jp/list/pathway/dosa
 ```
 
-Output: `kegg-dosa-geneset.pickle` and `kega-dosa-pathway-names.tsv` in `../../../static/app_data/enrichment_analysis/{NETWORK}/mapping`
+Output: 
+- `kegg-dosa-geneset.tsv` in `../../../static/raw_data/enrichment_analysis/kegg_dosa/geneset`
+- `kegg-dosa-geneset.pickle` and `kega-dosa-pathway-names.tsv` in `../../../static/app_data/enrichment_analysis/{NETWORK}/mapping`
 
 
 #### c. Topology-Based Analysis via SPIA
