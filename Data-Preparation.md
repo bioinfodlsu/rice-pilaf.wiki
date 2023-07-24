@@ -173,9 +173,9 @@ python enrichment_analysis/util/aggregate-po-annotations.py ../../../static/raw_
 ```
 
 Output: 
-- `go-annotations.tsv` in `../../../static/raw_data/enrichment_analysis/go`
-- `to-annotations.tsv` and `to-id-to-name.tsv` in `../../../static/raw_data/enrichment_analysis/to`
-- `po-annotations.tsv` and `po-id-to-name.tsv` in `../../../static/raw_data/enrichment_analysis/po`
+- `go-annotations.tsv` in `../../../static/raw_data/enrichment_analysis/go/{NETWORK}`
+- `to-annotations.tsv` and `to-id-to-name.tsv` in `../../../static/raw_data/enrichment_analysis/to/{NETWORK}`
+- `po-annotations.tsv` and `po-id-to-name.tsv` in `../../../static/raw_data/enrichment_analysis/po/{NETWORK}`
 
 ### 1. Ontology Enrichment Analysis
 
