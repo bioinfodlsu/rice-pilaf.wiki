@@ -45,7 +45,7 @@ Output: `ARC_to_ogi.pickle`, `Azu_to_ogi.pickle`, etc. in `../../../static/app_d
 This recipe converts the coexpression network to the respective formats required to run the module detection algorithms and generates the required mapping dictionaries to convert across the different network representation formats:
 
 ```
-python network_util/convert-to-int-edge-list.py ../../../static/raw_data/networks/{NETWORK}.txt ../../../static/raw_data/networks_modules/{NETWORK}/mapping
+python network_util/convert-to-int-edge-list.py ../../../static/app_data/networks/{NETWORK}.txt ../../../static/raw_data/networks_modules/{NETWORK}/mapping
 python module_util/generate-mapping-from-networkx-int-edge-graph.py ../../../static/raw_data/networks_modules/{NETWORK}/mapping/int-edge-list.txt ../../../static/raw_data/networks_modules/{NETWORK}/mapping/int-edge-list-node-mapping.pickle ../../../static/raw_data/networks_modules/{NETWORK}/mapping
 mkdir -p ../../../static/raw_data/networks_modules/{NETWORK}/temp/fox
 mkdir -p ../../../static/raw_data/networks_modules/{NETWORK}/temp/clusterone
@@ -121,7 +121,7 @@ Prerequisites:
 -   The source code of ClusterONE is also hosted on [GitHub](https://github.com/ntamas/cl1).
 
 ```
-java -jar module_detection/cluster_one-1.0.jar --output-format csv --min-density {MIN_DENSITY} ../../../static/raw_data/networks/{NETWORK}.txt > ../../../static/raw_data/networks_modules/{NETWORK}/temp/clusterone/clusterone-results-{MIN_DENSITY * 100}.csv
+java -jar module_detection/cluster_one-1.0.jar --output-format csv --min-density {MIN_DENSITY} ../../../static/app_data/networks/{NETWORK}.txt > ../../../static/raw_data/networks_modules/{NETWORK}/temp/clusterone/clusterone-results-{MIN_DENSITY * 100}.csv
 python module_util/get-modules-from-clusterone-results.py ../../../static/raw_data/networks_modules/{NETWORK}/temp/clusterone/clusterone-results-{MIN_DENSITY * 100}.csv ../../../static/raw_data/networks_modules/{NETWORK}/module_list/clusterone/{MIN_DENSITY * 100}
 ```
 
@@ -133,7 +133,7 @@ Output: `clusterone-module-list.tsv` in `../../../static/raw_data/networks_modul
 ### 5. Getting the Genes in the Coexpression Network
 
 ```
-python network_util/get-nodes-from-network.py ../../../static/raw_data/networks/{NETWORK}.txt ../../../static/app_data/networks_display/{NETWORK}
+python network_util/get-nodes-from-network.py ../../../static/app_data/networks/{NETWORK}.txt ../../../static/app_data/networks_display/{NETWORK}
 ```
 
 Output: `all-genes.txt` in `../../../static/app_data/networks_display/{NETWORK}`
