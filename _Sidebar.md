@@ -7,7 +7,7 @@
 ### [Datasets Used](https://github.com/bioinfodlsu/rice-pilaf/wiki/Datasets-Used)
 ### Under the Hood
   - Project Structure
-  - Tech Stack & Dependencies
+  - [Tech Stack & Dependencies](https://github.com/bioinfodlsu/rice-pilaf/wiki/Tech-Stack-&-Dependencies)
   - [Data Preparation](https://github.com/bioinfodlsu/rice-pilaf/wiki/Data-Preparation)
   - Data Passing & Persistence
   - Containerization
