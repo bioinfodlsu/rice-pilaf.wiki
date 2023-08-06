@@ -1,7 +1,7 @@
 This page describes the recipes for preparing our data (i.e., populating the `static` folder).
 
 ## Working Directory
-All the recipes on this page (with the exception of the recipes above, i.e., those for installing dependencies) assume that the working directory is **`prepare_data/workflow/scripts`**.
+All the recipes on this page assume that the working directory is `prepare_data/workflow/scripts`.
 
 ## Mapping OGI and Reference-Specific Accessions
 
