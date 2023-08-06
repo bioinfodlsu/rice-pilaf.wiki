@@ -1,32 +1,30 @@
-# Data Preparation
+## Preliminaries
 
-### 📁 All the recipes below assume that the working directory is `workflow/scripts`.
+This page describes the recipes for preparing our data (i.e., populating the `static` folder).
 
-Running the R scripts from the terminal require the [`optparse`](https://cran.r-project.org/web/packages/optparse/index.html) library. It can be installed by running the following command:
+### Dependencies
 
+Assuming that the working directory is the root of this repository, a quick way to install all the Python dependencies is by running
 ```
-Rscript -e "install.packages('optparse', repos ='https://cran.rstudio.com/')"
+python -m pip install dependencies/requirements-workflow.txt
 ```
 
-## Genome alignments for lift-over
-Whole-genome pairwise alignment between Nippbonbare and another reference was computed using [LAST version 1449](https://gitlab.com/mcfrith/last) 
-using the following recipe. 
+A quick way to install all the R dependencies is by running
 ```
-lastdb -P4 -uNEAR Nipponbare_db Nipponbare.fasta.gz
-last-train -P8 --revsym -E0.05 -C2 --sample-number=500 Nibbonbare_db otherref.fasta.gz > Nipponbare_otherref.train
-lastal -P4 -D1e8 -m20 -C2 --split-f=MAF+ -p Nipponbare_otherref.train Nipponbare_db otherref.fasta.gz > Nipponbare_otherref.maf
-last-split -r -m1e-5 Nipponbare_otherref.maf > Nipponbare_otherref.1to1.maf
-maf-conver gff Nipponbare_otherref.1to1.maf > Nipponbare_otherref.gff
+Rscript --vanilla dependencies/install-libraries-app.r
 ```
-Briefly, the commands perform the following.
-`lastdb` constructs an index. 
-`last-train` computes alignment scoring parameters suitable for the genome pair being aligned.
-`lastal` finds local alignments between Nipponbare and the other reference. 
-At this point a segment in Nipponbare may be aligned to multiple segments in the other reference, 
-although a segment in the other reference is aligned to at most one segment in Nipponbare.
-`last-split` computes takes the alignments from above and finds one best alignment for each segment of Nipponbare,
-resulting in a 1-to-1 alignments between the reference pairs.
-Finally, `maf-convert` converts the maf alignments into GFF format.
+
+The binary dependencies are as follows:
+1. _ClusterOne (for module detection)_ 
+   1. Download the JAR file from the [website of Paccanaro Lab](https://paccanarolab.org/static_content/clusterone/cluster_one-1.0.jar), or build it from its [source](https://github.com/ntamas/cl1).
+   1. Save the JAR file in the directory `prepare_data/workflow/scripts/module_detection`.
+
+1. _LazyFox (for module detection)_ 
+   1. Compile the binary from its [source](https://github.com/TimGarrels/LazyFox).
+   1. Save the compiled binary in the directory `prepare_data/workflow/scripts/module_detection`.
+
+### Working Directory
+All the recipes on this page (with the exception of the recipes above, i.e., those for installing dependencies) assume that the working directory is **`prepare_data/workflow/scripts`**.
 
 ## Mapping OGI and Reference-Specific Accessions
 
@@ -57,7 +55,6 @@ Paper: https://dl.acm.org/doi/10.1145/3404970
 
 Prerequisites:
 
--   Download the `LazyFox` binary from this [repository](https://github.com/TimGarrels/LazyFox), and save it in the directory `workflow/scripts/module_detection`.
 
 As mentioned in the LazyFox [paper](https://peerj.com/articles/cs-1291/), running LazyFox with a queue size of 1 and a thread count of 1 is equivalent to running the original FOX algorithm.
 
@@ -114,11 +111,6 @@ Output: `coach-module-list.tsv` in `../../../static/app_data/networks_modules/{N
 ### 4. Detecting Modules via ClusterONE
 
 Paper: https://www.nature.com/articles/nmeth.1938
-
-Prerequisites:
-
--   Download the ClusterONE JAR file from this [link](https://paccanarolab.org/static_content/clusterone/cluster_one-1.0.jar), and save it in the directory `workflow/scripts/module_detection`.
--   The source code of ClusterONE is also hosted on [GitHub](https://github.com/ntamas/cl1).
 
 ```
 java -jar module_detection/cluster_one-1.0.jar --output-format csv --min-density {MIN_DENSITY} ../../../static/app_data/networks/{NETWORK}.txt > ../../../static/raw_data/networks_modules/{NETWORK}/temp/clusterone/clusterone-results-{MIN_DENSITY * 100}.csv
