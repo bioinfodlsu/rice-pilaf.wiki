@@ -10,6 +10,6 @@
   - [Project Structure](https://github.com/bioinfodlsu/rice-pilaf/wiki/3.1.-Project-Structure)
   - [Tech Stack & Dependencies](https://github.com/bioinfodlsu/rice-pilaf/wiki/3.2.-Tech-Stack-&-Dependencies)
   - [Data Preparation](https://github.com/bioinfodlsu/rice-pilaf/wiki/3.3.-Data-Preparation)
-  - [Adding a Feature]()
+  - [Adding a Feature](https://github.com/bioinfodlsu/rice-pilaf/wiki/3.4.-Adding-a-Feature)
   - [Containerization]()
   - [CI/CD Pipeline]()
