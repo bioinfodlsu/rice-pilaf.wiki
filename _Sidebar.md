@@ -9,7 +9,7 @@
 ### [For Developers](https://github.com/bioinfodlsu/rice-pilaf/wiki/3.-For-Developers)
   - [Project Structure](https://github.com/bioinfodlsu/rice-pilaf/wiki/3.1.-Project-Structure)
   - [Tech Stack & Dependencies](https://github.com/bioinfodlsu/rice-pilaf/wiki/3.2.-Tech-Stack-&-Dependencies)
-  - [Datasets](https://github.com/bioinfodlsu/rice-pilaf/wiki/3.3.-Datasets-Used)
+  - [Datasets](https://github.com/bioinfodlsu/rice-pilaf/wiki/3.3.-Datasets)
   - [Data Preparation](https://github.com/bioinfodlsu/rice-pilaf/wiki/3.4.-Data-Preparation)
   - [Adding a Feature](https://github.com/bioinfodlsu/rice-pilaf/wiki/3.5.-Adding-a-Feature)
   - [Containerization]()
