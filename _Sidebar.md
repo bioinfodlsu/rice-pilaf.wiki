@@ -1,5 +1,5 @@
 ### [About RicePilaf](https://github.com/bioinfodlsu/rice-pilaf/wiki)
-### [Installation](https://github.com/bioinfodlsu/rice-pilaf/wiki/Installation)
+### [Installation](https://github.com/bioinfodlsu/rice-pilaf/wiki/1.-Installation)
 ### [User Guide](https://github.com/bioinfodlsu/rice-pilaf/wiki/2.-User-Guide)
   - Lift-Over
   - Gene Retrieval via Text Mining
