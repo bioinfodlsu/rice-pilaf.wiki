@@ -8,3 +8,8 @@
   - Browse Loci
 ### [For Developers](https://github.com/bioinfodlsu/rice-pilaf/wiki/3.-For-Developers)
   - [Project Structure](https://github.com/bioinfodlsu/rice-pilaf/wiki/3.1.-Project-Structure)
+  - [Tech Stack & Dependencies](https://github.com/bioinfodlsu/rice-pilaf/wiki/3.2.-Tech-Stack-&-Dependencies)
+  - [Data Preparation](https://github.com/bioinfodlsu/rice-pilaf/wiki/3.3.-Data-Preparation)
+  - [Adding a Feature]()
+  - [Containerization]()
+  - [CI/CD Pipeline]()
