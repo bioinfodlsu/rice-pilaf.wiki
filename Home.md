@@ -1,5 +1,3 @@
-Welcome to the rice-pilaf wiki!
+Welcome to the RicePilaf wiki!
 
-Installation: [[Installation]]
-User Guide: [[User Guide]]
-
+Go to the Pages sidebar to the right to information on installation, usage, adding features, deployment, etc.
