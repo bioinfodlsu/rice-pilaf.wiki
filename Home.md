@@ -1,4 +1,4 @@
-Welcome to **RicePilaf**, a post-GWAS/QTL analysis dashboard for rice genomes.
+### Welcome to **RicePilaf**, a post-GWAS/QTL analysis dashboard for rice genomes.
 
 As the number of genome-wide association studies (GWAS) and quantitative trait loci (QTL) mappings in rice continues to grow, so does the already-long list of genomic loci associated with important agronomic traits. Unraveling the biological mechanisms that tie the GWAS regions and QTLs to the trait of interest is challenging, especially since it requires collating functional genomics information about the loci from multiple, disparate data
 sources.
