@@ -5,6 +5,10 @@ sources.
 
 **RicePilaf** takes as input a set of genomic intervals obtained from QTL analysis or from LD-based clumping of significant GWAS SNPs. It then provides functional insights into rice QTLs and GWAS loci by integrating:
 - Pangenomic information from high-quality genome builds of multiple rice varieties
-
+- Co-expression information from genome-scale co-expression networks
+- Ontology and pathway information
+- Regulatory information from rice transcription factor databases
+- Epigenomic information from multiple high-throughput epigenetic experiments
+- Text-mining information extracted from scientific abstracts linking genes and traits
 
 Go to the **Pages sidebar** on your right to find information on installation, usage, feature addition, deployment, etc.
