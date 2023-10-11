@@ -1,7 +1,10 @@
-Welcome to RicePilaf, a post-GWAS/QTL analysis dashboard for rice genomes.
+Welcome to **RicePilaf**, a post-GWAS/QTL analysis dashboard for rice genomes.
 
-RicePilaf takes as input a set of genomic intervals obtained from QTL analysis or from LD-based clumping of significant GWAS SNPs.
-It infers possible biological mechanisms by evaluating the enrichment of the loci in co-expression modules and in transcription factors.
-To do this, it collates pan-genomic, co-expression, epigenomic, pathway, ontology, text-mining, and regulatory information from various sources.
+As the number of genome-wide association studies (GWAS) and quantitative trait loci (QTL) mappings in rice continues to grow, so does the already-long list of genomic loci associated with important agronomic traits. Unraveling the biological mechanisms that tie the GWAS regions and QTLs to the trait of interest is challenging, especially since it requires collating functional genomics information about the loci from multiple, disparate data
+sources.
 
-Go to the Pages sidebar on your right to find information on installation, usage, adding features, deployment, etc.
+**RicePilaf** takes as input a set of genomic intervals obtained from QTL analysis or from LD-based clumping of significant GWAS SNPs. It then provides functional insights into rice QTLs and GWAS loci by integrating:
+- Pangenomic information from high-quality genome builds of multiple rice varieties
+
+
+Go to the **Pages sidebar** on your right to find information on installation, usage, feature addition, deployment, etc.
